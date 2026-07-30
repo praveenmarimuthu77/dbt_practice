@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Local dbt connection profiles contain credentials
+dbt_project_1/tests/profiles.yml
