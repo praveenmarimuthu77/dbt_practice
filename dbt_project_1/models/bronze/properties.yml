@@ -22,10 +22,11 @@ models:
         data_tests:
           - unique
           - not_null
-      - name: store_name
+      - name: country
         data_tests:
           - accepted_values:
-              values: ['USA', 'Canada']
+              arguments:
+                values: ['USA', 'Canada']
               config:
                 severity: warn
     

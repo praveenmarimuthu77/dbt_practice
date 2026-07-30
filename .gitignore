@@ -10,4 +10,5 @@ wheels/
 .venv
 
 # Local dbt connection profiles contain credentials
-dbt_project_1/tests/profiles.yml
+profiles.yml
+.user.yml

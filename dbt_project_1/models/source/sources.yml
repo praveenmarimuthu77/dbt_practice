@@ -2,16 +2,19 @@ version: 2
 
 sources:
   - name: source
-    database: dbt_pro_dev
+    database: '{{ target.catalog }}'
     schema: source
     tables:
       - name: fact_sales
       - name: fact_returns
       - name: dim_date
+      # These two are named differently in the prod catalog than in dev
       - name: dim_customer
+        identifier: "{{ 'dim_customers' if target.name == 'prod' else 'dim_customer' }}"
       - name: dim_product
       - name: dim_store
       - name: items
+        identifier: "{{ 'dim_items' if target.name == 'prod' else 'items' }}"
 
 
 
