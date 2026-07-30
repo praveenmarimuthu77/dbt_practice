@@ -42,5 +42,5 @@ models:
       +materialized: table
       +schema: gold
 seeds:
-    dbt_project_1:
+  dbt_project_1:
     +schema: bronze
